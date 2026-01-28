@@ -1,0 +1,19 @@
+node:internal/modules/esm/resolve:300
+  return new ERR_PACKAGE_IMPORT_NOT_DEFINED(
+         ^
+
+TypeError [ERR_PACKAGE_IMPORT_NOT_DEFINED]: Package import specifier "#module-sync-enabled" is not defined imported from C:\Users\Reunion\Downloads\Compressed\murmure-speech-to-text--capy-replace-parakeet-wit-0e784a7b\murmure-speech-to-text--capy-replace-parakeet-wit-0e784a7b\node_modules\.pnpm\vite@7.3.1_@types+node@20.1_948cf2ea1a70db01f2f2c46f657601ae\node_modules\vite\dist\node\chunks\config.js
+    at importNotDefined (node:internal/modules/esm/resolve:300:10)
+    at packageImportsResolve (node:internal/modules/esm/resolve:751:9)
+    at moduleResolve (node:internal/modules/esm/resolve:848:16)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:718:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:735:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:764:52)
+    at #resolve (node:internal/modules/esm/loader:700:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:620:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:143:33) {
+  code: 'ERR_PACKAGE_IMPORT_NOT_DEFINED'
+}
+
+Node.js v24.12.0
